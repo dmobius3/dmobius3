@@ -39,7 +39,7 @@
 
 ---
 
-### In collaboration with:
+### 🤝 In collaboration with:
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
@@ -47,7 +47,7 @@
 
 ---
 
-### While killing time on:
+### 🤘 While killing time on:
 
 🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
 🕹️ Gran Turismo 7. Hollow Knight.\
