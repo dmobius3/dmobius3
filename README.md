@@ -34,7 +34,7 @@
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
-Standing wave tests using the geometry of the papers..
+**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where MIT supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots, and OpenWave supplies the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above. Each of the four bedrock papers has been reproduced blind on the platform, and the standing-wave branches are followed numerically under pre-registered terms, with negative results recorded as they come. The work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
 
 ---
 
