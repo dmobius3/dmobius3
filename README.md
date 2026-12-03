@@ -1,6 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" width="100%" alt="A Möbius band of light winding through a sphere"></p>
-
-### Working on
+### 👋 Hello, I'm working on:
 
 ---
 
@@ -32,16 +30,20 @@
 
 ---
 
-### Collaborating with
+### Collaborating with:
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
 Brief description of M8.
 
+---
+
 **Nonlinear Standing-Wave Branches on the Poincaré Homology Sphere: Ground States and Small-Amplitude Spectral Stability**
 [https://doi.org/10.5281/zenodo.24224843](https://doi.org/10.5281/zenodo.24224843) 
 
 >Brief description of the paper.
+
+---
 
 ### Interests
 
