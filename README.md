@@ -18,9 +18,23 @@
 
 ---
 
+**Twisted Quantum Modes on a Conic Möbius Band: Bound States, Holonomy, and a Stable First Positive Level**
+[https://papers.ssrn.com/abstract=6968741](https://papers.ssrn.com/abstract=6968741) 
+
+>Brief description of the paper.
+
+---
+
+**The Surviving Ray: the spin-3 coupling point that S³/2I selects, and its critical geometry**
+[https://doi.org/10.5281/zenodo.22681501](https://doi.org/10.5281/zenodo.22681501) 
+
+>Brief description of the paper.
+
+---
+
 ### Collaborating with
 
-**[The openwave banner?](https://github.com/openwave-labs/openwave)**
+[![OpenWave](https://raw.githubusercontent.com/openwave-labs/openwave/main/images/openwave-white-small.png#gh-dark-mode-only)](https://github.com/openwave-labs/openwave)[![OpenWave](https://raw.githubusercontent.com/openwave-labs/openwave/main/images/openwave-black-small.png#gh-light-mode-only)](https://github.com/openwave-labs/openwave)
 
 Brief description of M8.
 
