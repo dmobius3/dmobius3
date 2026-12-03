@@ -34,12 +34,12 @@
 
 ### Collaborating with
 
-[![OpenWave](https://raw.githubusercontent.com/openwave-labs/openwave/main/images/openwave-white-small.png#gh-dark-mode-only)](https://github.com/openwave-labs/openwave)[![OpenWave](https://raw.githubusercontent.com/openwave-labs/openwave/main/images/openwave-black-small.png#gh-light-mode-only)](https://github.com/openwave-labs/openwave)
+[![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
 Brief description of M8.
 
-**Standign wave branches**
-[https://papers.ssrn.com/abstract=7129118](https://papers.ssrn.com/abstract=7129118) 
+**Nonlinear Standing-Wave Branches on the Poincaré Homology Sphere: Ground States and Small-Amplitude Spectral Stability**
+[https://doi.org/10.5281/zenodo.24224843](https://doi.org/10.5281/zenodo.24224843) 
 
 >Brief description of the paper.
 
