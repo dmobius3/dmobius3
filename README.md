@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/dmobius3/mode-identity-theory"><img src="assets/hero.svg" width="100%" alt="A wave leaving a lattice-filled sphere and travelling outward along an axis."></a></p>
 
-### 👋 Hello, my current work includes:
+### 👋 Hi, my current work includes:
 
 ---
 
