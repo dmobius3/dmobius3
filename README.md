@@ -22,7 +22,12 @@
 
 **[The openwave banner?](https://github.com/openwave-labs/openwave)**
 
->Brief description of M8
+Brief description of M8.
+
+**Standign wave branches**
+[https://papers.ssrn.com/abstract=7129118](https://papers.ssrn.com/abstract=7129118) 
+
+>Brief description of the paper.
 
 ### Interests
 
