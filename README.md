@@ -1,25 +1,31 @@
 <p align="center"><img src="assets/banner.jpg" width="100%" alt="A Möbius band of light winding through a sphere"></p>
 
-### Hey, I'm Blake 👋
+## 👋 Welcome to my git profile
 
-[One or two lines about who you are: what you do, where you're based (St. Petersburg, FL), what you're building.]
+I'm an independent researcher working in spectral geometry and mathematical physics.
 
-[Optional second line: how you got here, or what drives the work.]
+### Current research
 
-## What I'm working on
+---
 
-- **[Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory)**: [one line on what it is]
+**Coexact Spectral Gaps from McKay Distance for Flat Bundles on Homogeneous Spherical Space Forms**
+[https://papers.ssrn.com/abstract=6968698](https://papers.ssrn.com/abstract=6968698) 
+
+> Brief description of the paper. Accepted to the Journal of Geometry and Symmetry in Physics, awaiting publication.
+
+---
+
+**An Affine Rho–Index Conversion and the Galois Pair on the Poincaré Homology Sphere**
+[https://papers.ssrn.com/abstract=7129118](https://papers.ssrn.com/abstract=7129118) 
+
+>Brief description of the paper.
+
+---
+
 - **[OpenWave](https://github.com/openwave-labs/openwave)**: [one line on your part in it]
-- [Anything else in progress]
 
-## Interests
+### Interests
 
 - [Interest group: item, item, item]
 - [Interest group: item, item, item]
 - [Interest group: item, item, item]
-
-## Find me
-
-ORCID: [0009-0007-4419-1311](https://orcid.org/0009-0007-4419-1311) \
-X: [@mode_identity](https://x.com/mode_identity) \
-YouTube: [@modeidentitytheory](https://www.youtube.com/@modeidentitytheory)
