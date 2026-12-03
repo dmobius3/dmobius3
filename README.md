@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/hero.svg" width="100%" alt="A wave leaving a lattice-filled sphere and travelling outward along an axis."></p>
+
 ### 👋 Hello, I'm currently working on:
 
 ---
