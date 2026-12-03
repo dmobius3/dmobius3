@@ -21,7 +21,7 @@
 **The Surviving Ray: the spin-3 coupling point that S³/2I selects, and its critical geometry**\
 [https://doi.org/10.5281/zenodo.22681501](https://doi.org/10.5281/zenodo.22681501) 
 
-> On S³/2I, binary-icosahedral symmetry cuts the four spin-3 scattering channels of a cubic self-interaction down to a single projective ray. At that coupling point the paper maps the critical geometry: the top multipole is least, 1/924, exactly on the coherent states and greatest, 463/924, on the hexagon (NOON) orbit.
+> On S³/2I, binary-icosahedral symmetry selects a single nonradial interaction ray from the spin-3 cubic self-interaction channels. At this coupling point, the paper determines the critical geometry: the top multipole attains its minimum, 1/924, exactly on the coherent states, and its maximum, 463/924, exactly on the hexagon (NOON) orbit.
 
 ---
 
