@@ -5,28 +5,28 @@
 **Coexact Spectral Gaps from McKay Distance for Flat Bundles on Homogeneous Spherical Space Forms**
 [https://papers.ssrn.com/abstract=6968698](https://papers.ssrn.com/abstract=6968698) 
 
-> Brief description of the paper. Accepted to the Journal of Geometry and Symmetry in Physics, awaiting publication.
+> The lowest nonzero eigenvalue of the Hodge Laplacian on twisted coexact 1-forms over S³/Γ can be read off the McKay graph: a constituent at McKay distance d ≥ 2 enters at level d. For every irreducible flat SU(2) connection the adjoint gap is 4/R², with one exception: the Galois-conjugate connection on the Poincaré homology sphere S³/2I gives 36/R². Accepted to the Journal of Geometry and Symmetry in Physics, awaiting publication.
 
 ---
 
 **An Affine Rho–Index Conversion and the Galois Pair on the Poincaré Homology Sphere**
 [https://papers.ssrn.com/abstract=7129118](https://papers.ssrn.com/abstract=7129118) 
 
->Brief description of the paper.
+> The Poincaré homology sphere S³/2I carries exactly two irreducible flat SU(2) connections, swapped by the Galois automorphism of ℚ(√5). An affine conversion turns Kronheimer-Nakajima index sums into rho invariants and places their difference, −8/5, exactly on the four conjugacy classes the swap moves. The E₈ filling detects the pair through its tautological bundles, as charge, while its raw homology cannot.
 
 ---
 
 **Twisted Quantum Modes on a Conic Möbius Band: Bound States, Holonomy, and a Stable First Positive Level**
 [https://papers.ssrn.com/abstract=6968741](https://papers.ssrn.com/abstract=6968741) 
 
->Brief description of the paper.
+> An exactly solvable quantum Hamiltonian on a Möbius band with a cone point, where a local defect and a global ℤ₂ holonomy enter the spectrum separately. The defect controls the ground state, which depends on the boundary condition chosen at the cone; topology and curvature fix a stable first positive level, 2/R² until a width-driven mode crossing.
 
 ---
 
 **The Surviving Ray: the spin-3 coupling point that S³/2I selects, and its critical geometry**
 [https://doi.org/10.5281/zenodo.22681501](https://doi.org/10.5281/zenodo.22681501) 
 
->Brief description of the paper.
+> On S³/2I, binary-icosahedral symmetry cuts the four spin-3 scattering channels of a cubic self-interaction down to a single projective ray. At that coupling point the paper maps the critical geometry: the top multipole is least, 1/924, exactly on the coherent states and greatest, 463/924, on the hexagon (NOON) orbit.
 
 ---
 
@@ -41,7 +41,7 @@ Brief description of M8.
 **Nonlinear Standing-Wave Branches on the Poincaré Homology Sphere: Ground States and Small-Amplitude Spectral Stability**
 [https://doi.org/10.5281/zenodo.24224843](https://doi.org/10.5281/zenodo.24224843) 
 
->Brief description of the paper.
+> Standing waves of the cubic Klein-Gordon equation on the Poincaré homology sphere, one field for each nontrivial flat bundle of 2I. Every bundle has an orbitally stable set of ground states at every nonzero charge; in five it is an explicit, spectrally stable family, and in the other three the small-amplitude branches are classified orbit by orbit.
 
 ---
 
