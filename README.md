@@ -47,8 +47,8 @@
 
 ---
 
-### Interests
+### Also killing time on:
 
-- [Interest group: item, item, item]
-- [Interest group: item, item, item]
-- [Interest group: item, item, item]
+🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
+🕹️ Gran Turismo 7. Hollow Knight.\
+📚 East of Eden, John Steinbeck.
