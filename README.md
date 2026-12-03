@@ -1,10 +1,6 @@
 <p align="center"><img src="assets/banner.jpg" width="100%" alt="A Möbius band of light winding through a sphere"></p>
 
-## 👋 Welcome to my git profile
-
-I'm an independent researcher working in spectral geometry and mathematical physics.
-
-### Current research
+### Working on
 
 ---
 
@@ -22,7 +18,11 @@ I'm an independent researcher working in spectral geometry and mathematical phys
 
 ---
 
-- **[OpenWave](https://github.com/openwave-labs/openwave)**: [one line on your part in it]
+### Collaborating with
+
+**[The openwave banner?](https://github.com/openwave-labs/openwave)**
+
+>Brief description of M8
 
 ### Interests
 
