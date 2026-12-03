@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/dmobius3/mode-identity-theory"><img src="assets/hero.svg" width="100%" alt="A wave leaving a lattice-filled sphere and travelling outward along an axis."></a></p>
 
-### 👋 Hello, I'm currently working on:
+### 👋 Hello, my current work includes:
 
 ---
 
@@ -39,7 +39,7 @@
 
 ---
 
-### Collaborating with:
+### In collaboration with:
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
@@ -47,7 +47,7 @@
 
 ---
 
-### Also killing time on:
+### While killing time on:
 
 🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
 🕹️ Gran Turismo 7. Hollow Knight.\
