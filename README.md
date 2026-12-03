@@ -1,4 +1,4 @@
-### 👋 Hello, I'm working on:
+### 👋 Hello, I'm currently working on:
 
 ---
 
@@ -34,7 +34,7 @@
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
-Brief description of M8.
+Standing wave tests using the geometry of the papers..
 
 ---
 
