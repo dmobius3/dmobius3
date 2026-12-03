@@ -16,13 +16,6 @@
 
 ---
 
-**Twisted Quantum Modes on a Conic Möbius Band: Bound States, Holonomy, and a Stable First Positive Level**
-[https://papers.ssrn.com/abstract=6968741](https://papers.ssrn.com/abstract=6968741) 
-
-> An exactly solvable quantum Hamiltonian on a Möbius band with a cone point, where a local defect and a global ℤ₂ holonomy enter the spectrum separately. The defect controls the ground state, which depends on the boundary condition chosen at the cone; topology and curvature fix a stable first positive level, 2/R² until a width-driven mode crossing.
-
----
-
 **The Surviving Ray: the spin-3 coupling point that S³/2I selects, and its critical geometry**
 [https://doi.org/10.5281/zenodo.22681501](https://doi.org/10.5281/zenodo.22681501) 
 
@@ -30,18 +23,25 @@
 
 ---
 
-### Collaborating with:
-
-[![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
-
-**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where MIT supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots, and OpenWave supplies the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above. Each of the four bedrock papers has been reproduced blind on the platform, and the standing-wave branches are followed numerically under pre-registered terms, with negative results recorded as they come. The work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
-
----
-
 **Nonlinear Standing-Wave Branches on the Poincaré Homology Sphere: Ground States and Small-Amplitude Spectral Stability**
 [https://doi.org/10.5281/zenodo.24224843](https://doi.org/10.5281/zenodo.24224843) 
 
 > Standing waves of the cubic Klein-Gordon equation on the Poincaré homology sphere, one field for each nontrivial flat bundle of 2I. Every bundle has an orbitally stable set of ground states at every nonzero charge; in five it is an explicit, spectrally stable family, and in the other three the small-amplitude branches are classified orbit by orbit.
+
+---
+
+**Twisted Quantum Modes on a Conic Möbius Band: Bound States, Holonomy, and a Stable First Positive Level**
+[https://papers.ssrn.com/abstract=6968741](https://papers.ssrn.com/abstract=6968741) 
+
+> An exactly solvable quantum Hamiltonian on a Möbius band with a cone point, where a local defect and a global ℤ₂ holonomy enter the spectrum separately. The defect controls the ground state, which depends on the boundary condition chosen at the cone; topology and curvature fix a stable first positive level, 2/R² until a width-driven mode crossing.
+
+---
+
+### Collaborating with:
+
+[![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
+
+**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where MIT supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots, and OpenWave supplies the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above. The work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
 
 ---
 
