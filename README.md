@@ -19,14 +19,14 @@
 ---
 
 **The Surviving Ray: the spin-3 coupling point that S³/2I selects, and its critical geometry**\
-[doi.org/10.5281/zenodo.22681501](https://doi.org/10.5281/zenodo.22681501) 
+[papers.ssrn.com/abstract=7515378](https://papers.ssrn.com/abstract=7515378) 
 
 > On S³/2I, binary-icosahedral symmetry selects a single nonradial interaction ray from the spin-3 cubic self-interaction channels. At this coupling point, the paper determines the critical geometry: the top multipole attains its minimum, 1/924, exactly on the coherent states, and its maximum, 463/924, exactly on the hexagon (NOON) orbit.
 
 ---
 
 **Nonlinear Standing-Wave Branches on the Poincaré Homology Sphere: Ground States and Small-Amplitude Spectral Stability**\
-[doi.org/10.5281/zenodo.24224843](https://doi.org/10.5281/zenodo.24224843) 
+[papers.ssrn.com/abstract=7706438](https://papers.ssrn.com/abstract=7706438) 
 
 > Standing waves of the cubic Klein-Gordon equation on the Poincaré homology sphere, one field for each nontrivial flat bundle of 2I. Every bundle has an orbitally stable set of ground states at every nonzero charge; in five it is an explicit, spectrally stable family, and in the other three the small-amplitude branches are classified orbit by orbit.
 
