@@ -43,12 +43,12 @@
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
-**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where [Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots. OpenWave provides the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above and the work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
+>**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where [Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots. OpenWave provides the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above and the work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
 
 ---
 
 ### 🤘 While killing time on:
 
-🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
-🕹️ Gran Turismo 7. Hollow Knight.\
-📚 East of Eden, John Steinbeck.
+>🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
+>🕹️ Gran Turismo 7. Hollow Knight.\
+>📚 East of Eden, John Steinbeck.
