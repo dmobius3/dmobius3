@@ -8,9 +8,9 @@ My work takes a topology-first approach to fundamental physics, exploring whethe
 
 Rather than introducing separate mechanisms for particles, forces, and cosmic evolution, Mode Identity Theory asks whether they emerge from one geometric framework governed by topology, symmetry, and modal realization.
 
-### ✍️ My papers include:
-
 ---
+
+### ✍️ My papers include:
 
 **Coexact Spectral Gaps from McKay Distance for Flat Bundles on Homogeneous Spherical Space Forms**\
 [papers.ssrn.com/abstract=6968698](https://papers.ssrn.com/abstract=6968698)
