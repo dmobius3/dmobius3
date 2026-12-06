@@ -4,7 +4,7 @@
 
 I investigate whether fundamental physics can be derived from geometry.
 
-My work takes a topology-first approach, exploring whether particle masses, force strengths, and cosmological parameters are different manifestations of a single underlying wave structure on the Poincaré homology sphere with a Möbius boundary condition.
+[Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) takes a topology-first approach, exploring whether particle masses, force strengths, and cosmological parameters are different manifestations of a single underlying wave structure on the Poincaré homology sphere with a Möbius boundary condition.
 
 ---
 
@@ -49,7 +49,7 @@ My work takes a topology-first approach, exploring whether particle masses, forc
 
 [![OpenWave](https://raw.githubusercontent.com/dmobius3/mode-identity-theory/main/files/assets/openwave-banner-graphite.svg)](https://github.com/openwave-labs/openwave)
 
->**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where [Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots. OpenWave provides the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above and the work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
+>**M8** is my research column on [OpenWave](https://github.com/openwave-labs/openwave), an open-source subatomic physics simulator: a field-dynamics collaboration where Mode Identity Theory supplies the geometry, the Möbius carrier and the Poincaré homology sphere S³/2I with its eight McKay slots. OpenWave provides the simulation engineering and the grading standards. Together we run waves through the geometry of the papers above and the work is tracked on the [M8 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m8_mit/research/m8_roadmap.md).
 
 ---
 
