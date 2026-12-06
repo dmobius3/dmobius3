@@ -52,3 +52,4 @@
 >🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
 >🕹️ Gran Turismo 7. Hollow Knight.\
 >📚 East of Eden, John Steinbeck.
+>📺 The Empress
