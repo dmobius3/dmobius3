@@ -2,7 +2,7 @@
 
 ###  👋 Hi
 
-I investigate whether fundamental physics can be derived from geometry.
+I investigate whether fundamental physics can be a consequence of geometry.
 
 [Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) takes a topology-first approach, exploring whether particle masses, force strengths, and cosmological parameters emerge from a single underlying wave structure on the Poincaré homology sphere with a Möbius boundary condition.
 
