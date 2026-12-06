@@ -2,9 +2,9 @@
 
 ###  👋 Hi
 
-I investigate whether the structure of physics can be derived from geometry.
+I investigate whether fundamental physics can be derived from geometry.
 
-My work takes a topology-first approach to fundamental physics, exploring whether particle masses, force strengths, and cosmological parameters are different manifestations of a single underlying wave structure on the Poincaré homology sphere with a Möbius boundary condition.
+My work takes a topology-first approach, exploring whether particle masses, force strengths, and cosmological parameters are different manifestations of a single underlying wave structure on the Poincaré homology sphere with a Möbius boundary condition.
 
 ---
 
