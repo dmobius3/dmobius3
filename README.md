@@ -1,6 +1,14 @@
 <p align="center"><a href="https://github.com/dmobius3/mode-identity-theory"><img src="assets/hero.svg" width="100%" alt="A wave leaving a lattice-filled sphere and travelling outward along an axis."></a></p>
 
-### 👋 Hi, my work includes:
+###  👋 Hi
+
+I investigate whether the structure of physics can be derived from geometry.
+
+My work takes a topology-first approach to fundamental physics, exploring whether particle masses, force strengths, and cosmological parameters are different manifestations of a single underlying wave structure on the Poincaré homology sphere with a Möbius boundary condition.
+
+Rather than introducing separate mechanisms for particles, forces, and cosmic evolution, Mode Identity Theory asks whether they emerge from one geometric framework governed by topology, symmetry, and modal realization.
+
+### ✍️ My papers include:
 
 ---
 
