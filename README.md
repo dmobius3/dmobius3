@@ -55,7 +55,7 @@ I investigate whether fundamental physics can be a consequence of geometry.
 
 ### 🤘 While killing time on:
 
->🎵 NuBreed 013, Spencer Brown. Live at Twilo, John Digweed.\
+>🎵 Live at Twilo, John Digweed.\
 >📚 East of Eden, John Steinbeck.\
 >📺 The Empress\
 >🕹️ Gran Turismo 7. Hollow Knight.
