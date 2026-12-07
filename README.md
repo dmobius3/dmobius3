@@ -4,7 +4,7 @@
 
 I investigate whether fundamental physics can be a consequence of geometry.
 
-[Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) takes a topology-first approach; exploring whether particle masses, force strengths, and cosmological parameters emerge from a single wave structure on the Poincaré homology sphere with a Möbius boundary condition.
+[Mode Identity Theory](https://github.com/dmobius3/mode-identity-theory) takes a topology-first approach; exploring whether particle masses, force strengths, and cosmological parameters emerge from a universal wave structure on the Poincaré homology sphere with a Möbius boundary condition.
 
 ---
 
