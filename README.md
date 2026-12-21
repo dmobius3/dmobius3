@@ -11,7 +11,7 @@ I investigate whether fundamental physics can be a consequence of geometry.
 ### ✍️ My papers include:
 
 **Coexact Spectral Gaps and McKay Distance for Flat Bundles on Homogeneous Spherical Space Forms**\
-[J. Geom. Symmetry Phys. 79: 89-105 (2027).](https://projecteuclid.org/journals/journal-of-geometry-and-symmetry-in-physics/volume-79/issue-none/Coexact-Spectral-Gaps-and-McKay-Distance-on-Homogeneous-Spherical-Space/10.7546/jgsp-79-2027-89-105.short)
+[J. Geom. Symmetry Phys. 79: 89-105 (2027)](https://projecteuclid.org/journals/journal-of-geometry-and-symmetry-in-physics/volume-79/issue-none/Coexact-Spectral-Gaps-and-McKay-Distance-on-Homogeneous-Spherical-Space/10.7546/jgsp-79-2027-89-105.short)
 
 > The lowest nonzero eigenvalue of the Hodge Laplacian on twisted coexact 1-forms over S³/Γ can be read off the McKay graph: a constituent at McKay distance d ≥ 2 enters at level d. For every irreducible flat SU(2) connection the adjoint gap is 4/R², with one exception: the Galois-conjugate connection on the Poincaré homology sphere S³/2I gives 36/R².
 
